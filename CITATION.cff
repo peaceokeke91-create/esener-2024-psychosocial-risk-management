@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "R code for: Organisational factors associated with psychosocial hazards and preventive risk management gaps in European workplaces: evidence from ESENER 2024"
+authors:
+  - family-names: Okeke
+    given-names: Peace Chinenye
+    affiliation: "Independent Researcher, Abuja, Nigeria"
+  - family-names: Musa
+    given-names: Iliyasu Abdulsalam
+    affiliation: "Department of Human Kinetics and Health Education, University of Nigeria, Nsukka, Nigeria"
+version: "1.0.0"
+license: MIT
+keywords:
+  - ESENER 2024
+  - psychosocial risks
+  - occupational safety and health
+  - multilevel logistic regression
+  - Europe

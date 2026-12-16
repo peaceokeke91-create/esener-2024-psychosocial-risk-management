@@ -1,0 +1,21 @@
+fig0_flow_diagram:
+Flow of establishments into the analytic samples, ESENER 2024. The stress action plan question (Q300) is asked only of establishments with 20 or more employees. Analyses of the Q304 prevention measures use establishments of all sizes: exposure-response model n = 37,602; matched-gap models n = 18,582 (time pressure), 8,477 (long or irregular hours), 8,428 (poor communication).
+
+fig1_gap_by_size:
+Weighted share of establishments lacking the matching preventive measure, among those reporting the corresponding hazard, by establishment size. Items marked (20+) are asked only of establishments with 20 or more employees, so for those items the 10-49 band covers 20-49 employees. Points or bars are estimates; error bars are 95% confidence intervals. Weights: estprop.
+
+fig2_forest_primary:
+Adjusted odds ratios (95% confidence intervals, log scale) for the absence of a formal stress action plan among hazard-exposed establishments with 20 or more employees (n = 11,538). Multilevel logistic regression with a random intercept for country, mutually adjusted for all variables in the model; sector, interview mode and respondent role are in the model but not shown. The size reference band is 20-49 employees.
+
+fig3_country_effects:
+Country random intercepts (log-odds of no formal stress action plan) from the null multilevel model, among hazard-exposed establishments with 20 or more employees. Intervals are 95% intervals based on the conditional standard deviation. Positive values mean that, relative to the average country, more establishments lack a plan.
+
+fig4_plan_by_hazard_count:
+Weighted percentage of establishments with a formal stress action plan, by number of reported hazards (of four), among establishments with 20 or more employees. Points or bars are estimates; error bars are 95% confidence intervals. Weights: estprop.
+
+fig5_tiered_gap_by_size:
+Weighted share of hazard-exposed establishments with 20 or more employees that lack (i) a formal stress action plan, (ii) a plan and any Q304 prevention measure, and (iii) a plan, a bullying procedure and any Q304 measure, by establishment size. The 10-49 band covers 20-49 employees. Points or bars are estimates; error bars are 95% confidence intervals. Weights: estprop.
+
+fig6_country_forest:
+Country-specific odds ratios (95% confidence intervals, log scale) for the absence of a formal stress action plan, by organisational factor, in countries with at least 250 establishments in the primary sample. Each country model is a logistic regression containing the three factors shown and establishment size. Dark red diamonds are the pooled random-effects estimates from the two-stage meta-analysis.
+

@@ -1,0 +1,14 @@
+"analysis","n"
+"All establishments",41458
+"20+ employees (formal items asked)",18749
+"20+ with at least 1 of 4 hazards",13124
+"  ... and valid Q300 (gap_plan)",12766
+"Primary multilevel model (complete cases)",11538
+"Safety representative contrast (20+ with a representative)",13272
+"Exposure-response: stress action plan (20+)",17618
+"Exposure-response: any Q304 measure (all sizes)",37602
+"Matched gap: time pressure (all sizes)",18582
+"Matched gap: long or irregular hours (all sizes)",8477
+"Matched gap: poor communication (all sizes)",8428
+"Tier 2 gap: no plan and no Q304 measure (20+, hazard-exposed)",11696
+"Tier 3 gap: no plan, bullying procedure or Q304 measure",11575
