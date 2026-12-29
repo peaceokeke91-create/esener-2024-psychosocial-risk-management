@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "R code for analyses of psychosocial risk management in European establishments using ESENER 2024"
+authors:
+  - family-names: Okeke
+    given-names: Peace Chinenye
+    affiliation: "Independent Researcher, Abuja, Nigeria"
+  - family-names: Musa
+    given-names: Iliyasu Abdulsalam
+    affiliation: "Department of Human Kinetics and Health Education, University of Nigeria, Nsukka, Nigeria"
+  - family-names: Ugwu
+    given-names: Ifeoma Precious
+    affiliation: "Independent Researcher, Abuja, Nigeria"
+version: "1.1.0"
+license: MIT
+keywords:
+  - ESENER 2024
+  - psychosocial risks
+  - risk assessment
+  - occupational safety and health
+  - multilevel logistic regression
+  - Europe
