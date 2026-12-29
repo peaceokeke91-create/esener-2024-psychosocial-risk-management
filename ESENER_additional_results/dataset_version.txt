@@ -1,1 +1,4 @@
-ESENER Additional Results
+File read: ZA9058_v2-0-0.dta
+za_nr: 9058
+version: 1.1.0 (2026-02-17)
+doi: doi:10.4232/1.14721
